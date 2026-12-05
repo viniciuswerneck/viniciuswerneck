@@ -30,7 +30,7 @@ Na prática, isso quer dizer roteamento entre vários modelos, fallback quando u
 | [GRBL Studio](https://github.com/viniciuswerneck/GRBL-Studio) | App desktop para máquinas de gravação e corte a laser |
 | [WinForge](https://github.com/viniciuswerneck/winforge) | Interface gráfica para o winget no Windows |
 | [LTools](https://github.com/viniciuswerneck/ltools) | Kit de ferramentas desktop para Laravel |
-| [Virtual Hosts Manager](https://github.com/viniciuswerneck/virtual-hosts-manager) | CLI para virtual hosts Apache e Nginx |
+| [Virtual Hosts Manager](https://github.com/viniciuswerneck/virtual-hosts-manager) | App web em Laravel para virtual hosts Apache, SSL local e versão de PHP por host |
 
 ---
 
