@@ -12,7 +12,7 @@ Na prática, isso quer dizer roteamento entre vários modelos, fallback quando u
 
 #### IA em produção
 
-**[Raio-X de Vizinhança](https://raiox.werneck.dev.br)** — análise de bairros e CEPs cruzando mais de 5 fontes públicas (IBGE, OSM, ViaCEP, clima, Wikipedia) com vários LLMs, RAG e fallback entre modelos. Responde em cerca de 5 segundos.
+**[Raio-X de Vizinhança](https://raiox.werneck.dev.br)** — análise de bairros e CEPs cruzando mais de 5 fontes públicas (IBGE, OSM, ViaCEP, clima, Wikipedia) com agentes de IA e RAG. As chamadas de IA passam pela llm-relay: NVIDIA Nemotron primeiro, Gemini de reserva, cerca de 3 segundos por resposta da IA medidos em produção.
 
 **[llm-relay](https://github.com/viniciuswerneck/llm-relay)** — biblioteca open source para Laravel, extraída do Raio-X: fallback entre modelos, rodízio de chaves, cache, custo por chamada e teto de gasto diário.
 
